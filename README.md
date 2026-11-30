@@ -26,6 +26,8 @@ Développée en **Java**, package `com.example.myapplication`.
 - **Android** : `compileSdk 36`, `minSdk 24` (Android 7.0) — compatible avec ~99 % des appareils
 - **UI** : AndroidX, AppCompat, Material Components, ConstraintLayout
 - **Persistance locale** : `SharedPreferences` (`app_prefs`, stats des parties)
+- **Contenus de jeu** : banques de questions en JSON dans `src/main/assets/`
+  (`culture.json`, `math.json`, `tunisie.json`) pour le quiz et le bingo géo
 - **Tests** : JUnit + Espresso (androidTest)
 
 ## Structure du dépôt
