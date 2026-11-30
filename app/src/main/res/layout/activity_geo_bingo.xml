@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0a0015">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:text="🌍 Geo Bingo"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#AFA9EC"
+            android:gravity="center"
+            android:layout_marginBottom="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/tvMapName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Map : Pays"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFD166"
+            android:gravity="center"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvTourGeo"
+            android:text="Tour du Joueur X"
+            android:textSize="14sp"
+            android:textColor="#4ECDC4"
+            android:gravity="center"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <GridLayout
+            android:id="@+id/geoGrid"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:rowCount="4"
+            android:columnCount="4"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etReponse"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Tape une réponse..."
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8884aa"
+            android:backgroundTint="#534AB7"
+            android:padding="10dp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnValider"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="✅ Valider"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0F6E56"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnNewMap"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="🎲 Nouvelle map"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#534AB7"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="90dp"
+                android:layout_height="55dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/card_robot">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="JOUEUR X"
+                    android:textSize="10sp"
+                    android:textColor="#8884aa"
+                    android:gravity="center" />
+
+                <TextView
+                    android:id="@+id/tvGeoScoreX"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="20sp"
+                    android:textColor="#FF6B9D"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="90dp"
+                android:layout_height="55dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="POINTS"
+                    android:textSize="10sp"
+                    android:textColor="#8884aa"
+                    android:gravity="center" />
+
+                <TextView
+                    android:id="@+id/tvGeoPoints"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="20sp"
+                    android:textColor="#AFA9EC"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="90dp"
+                android:layout_height="55dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/card_ami">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="JOUEUR O"
+                    android:textSize="10sp"
+                    android:textColor="#8884aa"
+                    android:gravity="center" />
+
+                <TextView
+                    android:id="@+id/tvGeoScoreO"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="20sp"
+                    android:textColor="#4ECDC4"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</RelativeLayout>
